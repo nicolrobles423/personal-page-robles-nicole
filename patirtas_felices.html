@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huellitas Felices - Clínica Veterinaria</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0a1a24;
+            color: #e8f4f8;
+        }
+
+        header {
+            background: #10283a;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        header span {
+            color: #19d3c5;
+        }
+
+        nav a {
+            color: #e8f4f8;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #19d3c5;
+        }
+
+        section {
+            padding: 50px 30px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+        }
+
+        .turquesa {
+            color: #19d3c5;
+        }
+
+        .boton {
+            display: inline-block;
+            padding: 10px 25px;
+            background: #19d3c5;
+            color: #0a1a24;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .tarjetas {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .tarjeta {
+            background: #19d3c5;
+            color: #0a1a24;
+            padding: 20px;
+            border-radius: 15px;
+            width: 220px;
+        }
+
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        input, select, button {
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            font-size: 1rem;
+        }
+
+        button {
+            background: #19d3c5;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #10283a;
+            color: #9bb5c2;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>🐾 Huellitas<span>Felices</span></h2>
+        <nav>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section>
+        <h1>Cuidado Veterinario <span class="turquesa">con Amor</span></h1>
+        <p>Clínica veterinaria de Nicole Robles, dedicada a la salud y el bienestar de tus mascotas.</p>
+        <a href="#contacto" class="boton">Agenda tu cita</a>
+    </section>
+
+    <section id="servicios">
+        <h2>Nuestros <span class="turquesa">Servicios</span></h2>
+        <div class="tarjetas">
+            <div class="tarjeta">
+                <h3>🩺 Consulta</h3>
+                <p>Revisión y diagnóstico de tu mascota.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>💉 Vacunación</h3>
+                <p>Vacunas al día para perros y gatos.</p>
+            </div>
+            <div class="tarjeta">
+                <h3>✂️ Peluquería</h3>
+                <p>Baño, corte de pelo y uñas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Agenda tu <span class="turquesa">Cita</span></h2>
+        <form onsubmit="enviar(event)">
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="text" placeholder="Nombre de tu mascota" required>
+            <select required>
+                <option value="">Selecciona el servicio</option>
+                <option>Consulta</option>
+                <option>Vacunación</option>
+                <option>Peluquería</option>
+            </select>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Huellitas Felices · Nicole Robles</p>
+    </footer>
+
+    <script>
+        function enviar(evento) {
+            evento.preventDefault();
+            alert("¡Gracias! Te contactaremos pronto para confirmar tu cita.");
+            evento.target.reset();
+        }
+    </script>
+
+</body>
+</html>
