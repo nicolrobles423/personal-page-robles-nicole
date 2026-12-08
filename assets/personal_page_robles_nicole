@@ -1,0 +1,34 @@
+server {
+   listen 80;
+   listen [::]:80;
+   server_name personal-page-robles-nicole.uaeftt.ute.site;
+
+
+
+
+   root /var/www/personal-page-robles-nicole-landing;
+   index index.html;
+
+
+
+
+   add_header X-Content-Type-Options nosniff;
+   add_header X-Frame-Options SAMEORIGIN;
+   add_header Referrer-Policy strict-origin-when-cross-origin;
+
+
+
+
+   location / {
+       try_files $uri $uri/ =404;
+   }
+
+
+
+
+   location ~* \.(js|css|png|jpg|jpeg|gif|svg|ico|woff2?)$ {
+       expires 7d;
+       add_header Cache-Control "public, max-age=604800, immutable";
+       try_files $uri =404;
+   }
+}
